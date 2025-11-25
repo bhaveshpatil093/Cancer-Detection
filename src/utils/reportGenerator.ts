@@ -1,5 +1,4 @@
 import jsPDF from 'jspdf'
-import html2canvas from 'html2canvas'
 import { SkinCancerPrediction, LungCancerPrediction } from '../types'
 
 export const generateSkinCancerReport = async (

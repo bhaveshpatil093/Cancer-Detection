@@ -1,5 +1,3 @@
-import { SkinCancerClass } from '../../types'
-
 interface ConfusionMatrixProps {
   matrix: number[][]
   className?: string

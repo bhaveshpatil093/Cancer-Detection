@@ -2,7 +2,7 @@ import { SkinCancerPrediction, LungCancerPrediction, SkinCancerClass } from '../
 
 // Generate realistic skin cancer prediction
 export const generateSkinCancerPrediction = (
-  imageFile: File
+  _imageFile: File
 ): Promise<SkinCancerPrediction> => {
   return new Promise((resolve) => {
     // Simulate processing delay
@@ -64,7 +64,7 @@ export const generateSkinCancerPrediction = (
 
 // Generate realistic lung cancer prediction
 export const generateLungCancerPrediction = (
-  imageFile: File
+  _imageFile: File
 ): Promise<LungCancerPrediction> => {
   return new Promise((resolve) => {
     setTimeout(() => {
